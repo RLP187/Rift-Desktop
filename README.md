@@ -16,7 +16,7 @@ Rift ist danach über das Startmenü erreichbar. Mit `-Watch` startet ab der nä
 
 ## Automatische Updates
 
-Du brauchst kein GitHub-Konto. Automatische Updates sind ab 0.2.36 standardmäßig aktiv. In **Updates** kannst du sie abschalten.
+Du brauchst kein GitHub-Konto. Automatische Updates sind ab 0.2.36 standardmäßig aktiv. In **Updates** kannst du sie abschalten. Ab 0.2.37 kannst du dort mit **Check now** sofort nachsehen, ob eine neue Version verfügbar ist. Lass bei einem Treffer **Automatic updates** aktiviert, drücke **Save** und schließe League und Rift.
 
 - Mit Hintergrunddienst prüft Rift stündlich, wenn League und Rift geschlossen sind.
 - Bei manuellem Start prüft Rift beim Beenden, höchstens einmal pro Stunde. Schließe League vor Rift.
@@ -25,6 +25,8 @@ Du brauchst kein GitHub-Konto. Automatische Updates sind ab 0.2.36 standardmäß
 ## Erste Schritte
 
 Unter **Draft** kannst du Runen und Summoner Spells vorab ansehen. Prüfe **Auto-apply to League** und **Auto spells**, bevor du die Championauswahl benutzt. Mit deaktiviertem **Auto spells** bleiben deine eigenen Spells erhalten.
+
+Standardmäßig setzt Rift Flash auf D und im Jungle Smite auf F. Unter **Advanced → Allow pairs without Flash** kannst du ab 0.2.38 auch Kombinationen ohne Flash zulassen. Rift braucht dafür dasselbe Paar in mindestens fünf verschiedenen Spielen und eine Mehrheit von mindestens zwei Dritteln sowohl mit als auch ohne Gewichtung. Im Jungle bleibt Smite auf F.
 
 Persönliche Profile, API-Schlüssel und gesammelte Partien sind nicht im Download enthalten. Matchverlauf und Datensammlung benötigen einen eigenen gültigen Riot-API-Schlüssel. Itemvorschläge erscheinen erst mit passenden lokalen Spieldaten. Teile keine Schlüssel oder Lockfiles.
 
